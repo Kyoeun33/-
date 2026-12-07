@@ -1,2 +1,8 @@
-# Large pretrained word vectors (download separately)
+# Large pretrained word vectors and generated model (download or regenerate locally)
 /GoogleNews-vectors-negative300.bin
+/fasttext.bin
+
+# Local Python installation packages
+/mecab_python-0.996_ko_0.9.2_msvc-cp311-cp311-win_amd64.whl
+/jpype1-1.8.1-cp311-cp311-win_amd64.whl
+
